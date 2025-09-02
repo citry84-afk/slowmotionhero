@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slow Motion Hero - Documentos Legales</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h2 {
+            color: #4a5568;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #718096;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            opacity: 0.8;
+        }
+
+        footer a {
+            color: #ffd700;
+            text-decoration: none;
+        }
+
+        .info-section {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 Slow Motion Hero</h1>
+            <p class="subtitle">Documentos Legales y Políticas</p>
+        </header>
+        
+        <div class="info-section">
+            <h3>📱 Sobre la Aplicación</h3>
+            <p>
+                <strong>Slow Motion Hero</strong> es un juego móvil de arcade disponible para iOS y Android. 
+                Estos documentos establecen nuestras políticas de privacidad y términos de uso.
+            </p>
+        </div>
+        
+        <main>
+            <div class="card-grid">
+                <div class="card">
+                    <h2>📋 Política de Privacidad</h2>
+                    <p>Información completa sobre cómo recopilamos, usamos y protegemos tus datos personales.</p>
+                    <p><strong>Actualizada:</strong> Diciembre 2024</p>
+                    <a href="privacy_policy.html" class="btn">Ver Política</a>
+                </div>
+                
+                <div class="card">
+                    <h2>📜 Términos de Servicio</h2>
+                    <p>Condiciones de uso, derechos y obligaciones al usar la aplicación Slow Motion Hero.</p>
+                    <p><strong>Versión:</strong> 1.0</p>
+                    <a href="terms_of_service.html" class="btn">Ver Términos</a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2>📞 Contacto</h2>
+                <p>¿Tienes preguntas sobre privacidad o términos de uso?</p>
+                <div style="margin: 20px 0;">
+                    <p><strong>Email de Privacidad:</strong> <a href="mailto:privacy@slowmotionhero.com" style="color: #667eea;">privacy@slowmotionhero.com</a></p>
+                    <p><strong>Soporte General:</strong> <a href="mailto:support@slowmotionhero.com" style="color: #667eea;">support@slowmotionhero.com</a></p>
+                    <p><strong>Tiempo de respuesta:</strong> Máximo 72 horas</p>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 Slow Motion Hero. Todos los derechos reservados.</p>
+            <p>Disponible en <strong>App Store</strong> y <strong>Google Play</strong></p>
+            <br>
+            <p><small>Cumple con GDPR, COPPA, CCPA y normativas de Apple y Google</small></p>
+        </footer>
+    </div>
+</body>
+</html>
+
+
